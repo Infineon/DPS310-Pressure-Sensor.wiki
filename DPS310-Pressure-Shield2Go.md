@@ -12,3 +12,5 @@ The pin layout of the DPS310 Pressure Shield2Go can be found below (the original
 * Breakable head to get direct access to the DPS310
 * Switchable between I²C and SPI by moving 0 Ohm resistors or by adding solder bridges
 * Arduino library
+* Solder jumper to switch the I²C addresses
+* Solder jumper to connect the INT/GPIO3 pin
