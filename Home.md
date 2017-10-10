@@ -2,6 +2,7 @@
 Welcome to the DPS310-Pressure-Sensor wiki!
 You'll find here information about the DPS310 evaluation boards and how to use them with the library for Arduino.
 Additionally, we will provide information on the examples and usage of the presure sensor.
+The board will be available soon via distributors. As soon as it will be released, we will add a notice here.
 
 # Introduction
 The DPS310 is a miniaturized Digital Barometric Air Pressure Sensor with a high accuracy and a low current consumption, capable of measuring both pressure and temperature. The pressure sensor element is based on a capacitive sensing principle which guarantees high precision during temperature changes. The small package makes the DPS310 ideal for mobile applications and wearable devices. 
