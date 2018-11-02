@@ -16,6 +16,7 @@ The result FIFO can store up to 32 measurement results, allowing for a reduced h
 * Software compatible with Arduino and library fully integrated into the Arduino IDE
 * Standard delivery of the board in terms of interface mode is I²C with 0x77 when the 0 Ohm resistors are soldered as shown on the right picture
 * Sales Name S2GO PRESSURE DPS310 and OPN S2GOPRESSUREDPS310TOBO1
+* Each sensor can only work either SPI or I2C. To convert from SPI to I2C, for example, you have to re-solder the resistors on the Shield2Go evaluation board for DPS310. Please take care that every Shield2Go for the DPS310 is shipped as I2C configuration of the resistors right now.
 
 `Ensure that no voltage applied to any of the pins exceeds the absolute maximum rating of 4 V`
 
