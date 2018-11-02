@@ -37,7 +37,7 @@ The Shield2Go form factor of the Shield2Go evaluation board is directly compatib
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/DPS310_S2Go_w_XMC2Go.png" width=250>
 
-Open one of the examples for the DPS310 from File – Examples and select as board XMC1100 XMC2Go. Connect the stacked boards to the PC and press the Upload button. Select the related COM port from Tools – Port and open the serial monitor with the set baud rate (see sketch/code with Serial.begin(<BAUDRATE>);)
+Open one of the examples for the DPS310 from `File – Examples` and select as board `XMC1100 XMC2Go`. Connect the stacked boards to the PC and press the Upload button. Select the related COM port from `Tools – Port` and open the serial monitor with the set baud rate (see sketch/code with `Serial.begin(<BAUDRATE>);`)
 
 ## Important Warning
 
