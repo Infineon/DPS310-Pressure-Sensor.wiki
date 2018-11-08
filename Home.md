@@ -30,7 +30,7 @@ The result FIFO can store up to 32 measurement results, allowing for a reduced h
 
 <img src="https://github.com/Infineon/Assets/blob/master/Pictures/Schematic_DPS310_Shield2Go.png" width=900>
 
-## Example with XMC2Go
+## Example with XMC 2Go
 
 The Shield2Go form factor of the Shield2Go evaluation board is directly compatible with the [XMC2Go](https://www.infineon.com/cms/de/product/evaluation-boards/kit_xmc_2go_xmc1100_v1/) board
 
